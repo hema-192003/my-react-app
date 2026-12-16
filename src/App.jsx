@@ -129,9 +129,8 @@ function App() {
 
       {!inMeeting ? (
         <div className="home">
-          <h1>Zoom Clone</h1>
-          <p>Connect with people through video meetings.</p>
-
+          <h1>Welcome to My React Application</h1>
+          <p>I am learning React and GitHub.</p>
           <button
             className="create-btn"
             onClick={() =>
@@ -222,3 +221,4 @@ function App() {
 }
 
 export default App;
+
