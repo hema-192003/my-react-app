@@ -1,0 +1,173 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #101827;
+  color: white;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home {
+  background: #1e293b;
+  padding: 50px;
+  border-radius: 15px;
+  text-align: center;
+  width: 450px;
+}
+
+.home h1 {
+  color: #38bdf8;
+  margin-bottom: 15px;
+}
+
+.home p {
+  margin-bottom: 25px;
+  color: #cbd5e1;
+}
+
+button {
+  border: none;
+  padding: 13px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  background: #2563eb;
+  color: white;
+  margin: 5px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.create-btn {
+  background: #16a34a;
+  margin-bottom: 25px;
+}
+
+.join-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input {
+  padding: 13px;
+  border-radius: 8px;
+  border: 1px solid #64748b;
+  font-size: 15px;
+}
+
+.meeting {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  width: 100%;
+  padding: 20px;
+  background: #1e293b;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h2 {
+  color: #38bdf8;
+}
+
+.video-area {
+  width: 80%;
+  max-width: 900px;
+  height: 480px;
+  margin: 35px auto;
+  background: #334155;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: black;
+}
+
+.camera-off {
+  text-align: center;
+}
+
+.camera-off h2 {
+  margin-bottom: 10px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px;
+}
+
+.controls button {
+  min-width: 120px;
+}
+
+.leave-btn {
+  background: #dc2626;
+}
+
+.leave-btn:hover {
+  background: #b91c1c;
+}
+
+.sharing-label {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #16a34a;
+  padding: 8px;
+  border-radius: 5px;
+}
+
+.error {
+  color: #f87171;
+  margin: 10px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .home {
+    width: 90%;
+    padding: 25px;
+  }
+
+  .video-area {
+    width: 95%;
+    height: 350px;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
